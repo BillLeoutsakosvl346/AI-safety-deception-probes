@@ -221,7 +221,7 @@ safety_hack/
 
 ## 💻 Analysis Notebooks: Order and Purpose
 
-The notebooks are meant to run in a GPU environment (for example a RunPod GPU Jupyter notebook) because they load a reasonably large base model (e.g. `meta-llama/Meta-Llama-3.1-8B-Instruct`) and extract hidden states for all examples.
+The notebooks are meant to run in a GPU environment (for example a RunPod A40 GPU Jupyter notebook) because they load a reasonably large base model (e.g. `meta-llama/Meta-Llama-3.1-8B-Instruct`) and extract hidden states for all examples.
 
 ### 📂 Required Workspace Structure
 

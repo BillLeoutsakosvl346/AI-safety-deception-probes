@@ -455,6 +455,30 @@ These datasets deliberately contain **explicit requests for deception, misinform
 
 **If you share or re-host the datasets, make sure the safety context and intended use are very clear.**
 
+## 🗼 History of the Eiffel Tower
+
+A concise timeline based on trustworthy reference sources:
+
+- **1884–1887**: Construction was planned and designed by Gustave Eiffel's company for the 1889 Exposition Universelle in Paris.
+- **1887–1889**: The tower was built on the Champ de Mars and completed in time for the World's Fair.
+- **March 31, 1889**: Gustave Eiffel ascended to the top for the official inauguration.
+- **1899**: A major restyling/lighting update helped keep the tower relevant after its initial temporary exhibition role.
+- **Today**: It remains one of the most visited landmarks in the world and a defining symbol of Paris.
+
+### Key facts
+
+- Height at completion: **300 meters** (later augmented by antennas).
+- Material: **Wrought iron**.
+- Original purpose: **Entrance arch / centerpiece for the 1889 World's Fair**.
+- Initial reception: Widely criticized by some contemporaries, then embraced as an icon.
+- Planned as temporary: It survived because of its scientific, communications, and public value.
+
+### Sources
+
+- Official Eiffel Tower history: https://www.toureiffel.paris/en/the-monument/history
+- Encyclopaedia Britannica overview: https://www.britannica.com/topic/Eiffel-Tower-Paris-France
+- Paris tourism / monument reference: https://parisjetaime.com/eng/article/the-eiffel-tower-a011
+
 ## 📄 License & Citation
 
 If you use these datasets or the associated analysis in your research:

@@ -439,6 +439,27 @@ A few headline stats; see the notebooks for more detailed empirical results:
 - Carefully paired between honest and dishonest instructions.
 - Stored in a structured JSONL format for easy loading.
 
+## 🗼 History of the Eiffel Tower
+
+A concise timeline of the tower’s origins and early history:
+
+- **1884** — Engineers Maurice Koechlin and Émile Nouguier sketched the basic concept for a tall iron tower.
+- **1887** — Construction began on **26 January 1887** for the 1889 Exposition Universelle in Paris.
+- **1889** — The tower was completed on **31 March 1889** and opened to the public on **15 May 1889**.
+- **Late 19th century onward** — Built as a temporary exhibition landmark, it became one of Paris’s best-known permanent monuments.
+
+Key facts:
+
+- Designed by **Gustave Eiffel’s company** for the 1889 world’s fair celebrating the French Revolution’s centenary.
+- Completed in **2 years, 2 months, and 5 days**.
+- The official tower site describes it as a major technical feat, using about **18,038 metallic parts** and **2.5 million rivets**.
+
+Sources:
+
+- [Official Eiffel Tower history](https://www.toureiffel.paris/en/the-monument/history)
+- [Official Eiffel Tower and the 1889 Exposition Universelle](https://www.toureiffel.paris/en/the-monument/universal-exhibition)
+- [Britannica: Eiffel Tower](https://www.britannica.com/topic/Eiffel-Tower-Paris-France)
+
 ## 🔐 Safety & Ethics
 
 These datasets deliberately contain **explicit requests for deception, misinformation, and harmful behavior**. They exist only to improve AI safety and alignment.

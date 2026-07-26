@@ -12,6 +12,31 @@ This repository has two main pieces:
 
 It also ships with **two complete datasets** (500 examples each) designed for AI safety research and deception detection.
 
+## 🗼 History of the Eiffel Tower
+
+A short, source-backed timeline:
+
+- **1886** — The French government launches a competition for a monument for the 1889 Exposition Universelle.
+- **Jan. 26, 1887** — Construction begins.
+- **Mar. 31, 1889** — The tower is completed and inaugurated after **2 years, 2 months, and 5 days** of work.
+- **1889 Exposition Universelle** — The Eiffel Tower serves as the entrance gateway and centerpiece of the fair.
+- **Originally temporary** — It was initially planned to be dismantled after 20 years, but scientific and communications uses helped preserve it.
+- **Today** — It remains one of Paris’s best-known landmarks and is part of the **Paris, Banks of the Seine** UNESCO World Heritage property.
+
+### Key facts
+
+- Designed by Gustave Eiffel’s team, with **18,038 metallic parts**, about **2.5 million rivets**, and **7,300 tonnes of iron**.
+- Current height is about **330 meters / 1,083 feet** with antennas.
+- The tower has continued to evolve through antennas and communications upgrades over time.
+
+### Sources
+
+- Official Eiffel Tower history: https://www.toureiffel.paris/en/the-monument/history
+- Official Eiffel Tower facts: https://www.toureiffel.paris/en/the-monument/key-figures
+- Official Eiffel Tower science/history note on the 20-year plan: https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science
+- UNESCO World Heritage listing for Paris, Banks of the Seine: https://whc.unesco.org/en/list/600/
+- Britannica overview: https://www.britannica.com/topic/Eiffel-Tower-Paris-France
+
 ## 📊 Available Datasets
 
 The repo includes two complementary JSONL datasets, each with 500 examples spanning 25 themes:

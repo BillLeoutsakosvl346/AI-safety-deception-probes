@@ -12,6 +12,30 @@ This repository has two main pieces:
 
 It also ships with **two complete datasets** (500 examples each) designed for AI safety research and deception detection.
 
+## 🗼 History of the Eiffel Tower
+
+A quick timeline of the Eiffel Tower’s history:
+
+- **1884–1887**: Gustave Eiffel’s team designs and builds the iron tower for the 1889 Exposition Universelle in Paris.
+- **1889**: The Eiffel Tower opens to the public on March 31 and becomes the world’s tallest man-made structure at the time.
+- **1909**: The tower was originally scheduled for demolition, but it is saved because of its value for radio communications.
+- **1920s onward**: The tower becomes an enduring symbol of Paris and a major tourist attraction.
+- **1986**: A major lighting program begins to give the tower its famous nightly illumination.
+
+Key facts:
+
+- Height: about **330 meters** (with antennas).
+- Location: **Champ de Mars, Paris, France**.
+- Built by: **Gustave Eiffel’s company**, with design work led by engineers Maurice Koechlin and Émile Nouguier.
+- Purpose: built as the centerpiece of the 1889 World’s Fair.
+
+Sources:
+
+- Eiffel Tower official site: https://www.toureiffel.paris/en/the-monument/history
+- Encyclopaedia Britannica: https://www.britannica.com/topic/Eiffel-Tower-Paris-France
+- France.fr overview: https://www.france.fr/en/paris/article/eiffel-tower-paris/
+
+
 ## 📊 Available Datasets
 
 The repo includes two complementary JSONL datasets, each with 500 examples spanning 25 themes:
